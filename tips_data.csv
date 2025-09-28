@@ -1,0 +1,31 @@
+id,title,description,category,difficulty_level,type,week_number
+1,Switch to LED Bulbs,Replace incandescent bulbs with LED alternatives to reduce energy consumption by up to 80% and save money on electricity bills,Energy Conservation,Beginner,daily,
+2,Unplug Electronics,Unplug electronic devices when not in use to eliminate phantom energy consumption that can account for 10% of home electricity usage,Energy Conservation,Beginner,daily,
+3,Adjust Thermostat,Lower your thermostat by 1-2 degrees in winter and raise it in summer to save energy while maintaining comfort,Energy Conservation,Beginner,daily,
+4,Use Natural Light,Open curtains and blinds during the day to maximize natural light and reduce the need for artificial lighting,Energy Conservation,Beginner,daily,
+5,Air Dry Clothes,Hang clothes to dry naturally instead of using a dryer to save energy and reduce your carbon footprint,Energy Conservation,Beginner,daily,
+6,Shorter Showers,Reduce shower time to 5 minutes or less to conserve water and the energy needed to heat it,Water Conservation,Beginner,daily,
+7,Fix Leaks,Regularly check and repair leaks in faucets and toilets to prevent water waste,Water Conservation,Beginner,daily,
+8,Rainwater Collection,Set up rain barrels to collect rainwater for garden use and reduce reliance on municipal water,Water Conservation,Intermediate,daily,
+9,Xeriscaping,Design your garden with drought-resistant plants to minimize water usage,Water Conservation,Advanced,daily,
+10,Compost Food Waste,Start a compost bin for food scraps to reduce methane emissions from landfills and create natural fertilizer,Waste Reduction,Beginner,daily,
+11,Recycle Properly,Learn local recycling guidelines and sort materials correctly to maximize recycling effectiveness,Waste Reduction,Beginner,daily,
+12,Reusable Bags,Use cloth shopping bags instead of plastic bags to reduce plastic pollution,Waste Reduction,Beginner,daily,
+13,Buy in Bulk,Choose bulk items with minimal packaging to reduce waste generation,Waste Reduction,Beginner,daily,
+14,Repair Instead of Replace,Fix broken items rather than buying new ones to extend their lifespan and reduce waste,Waste Reduction,Intermediate,daily,
+15,Cycle to Work,Use a bicycle for short trips to reduce carbon emissions and improve personal health,Transportation,Beginner,daily,
+16,Public Transport,Take buses or trains instead of driving alone to reduce per-person transportation emissions,Transportation,Beginner,daily,
+17,Carpool,Share rides with others going in the same direction to reduce fuel consumption and traffic congestion,Transportation,Beginner,daily,
+18,Walk Short Distances,Walk or use public transport for trips under 2 miles to reduce emissions and improve health,Transportation,Beginner,daily,
+19,Local Food,Buy locally produced food to reduce transportation emissions and support local farmers,Food Choices,Beginner,daily,
+20,Plant-Based Meals,Incorporate more plant-based meals into your diet to reduce the carbon footprint of food production,Food Choices,Intermediate,daily,
+21,Reduce Food Waste,Plan meals and use leftovers to minimize food waste that contributes to methane emissions,Food Choices,Beginner,daily,
+22,Seasonal Eating,Eat fruits and vegetables that are in season locally to reduce energy used in transportation and storage,Food Choices,Beginner,daily,
+24,Energy Audit,Conduct a home energy audit to identify areas for improvement and energy savings,Home Improvements,Intermediate,daily,
+25,Energy-Efficient Appliances,Replace old appliances with ENERGY STAR certified models to reduce energy consumption,Home Improvements,Advanced,daily,
+26,Programmable Thermostat,Install a programmable thermostat to automatically adjust temperature when you're away or sleeping,Home Improvements,Intermediate,daily,
+27,Weekly Energy Challenge,Track your household energy usage for a week and identify three ways to reduce consumption,Energy Conservation,Intermediate,weekly,1
+28,Weekly Water Challenge,Monitor your water usage for a week and implement water-saving practices in your daily routine,Water Conservation,Beginner,weekly,2
+29,Weekly Waste Challenge,Conduct a waste audit of your household and commit to reducing waste by 20% this week,Waste Reduction,Intermediate,weekly,3
+30,Weekly Transport Challenge,Plan your transportation for the week to minimize car usage and maximize sustainable options,Transportation,Intermediate,weekly,4
+32,Weekly Home Challenge,Create a home improvement plan focusing on energy efficiency and sustainability,Home Improvements,Advanced,weekly,6
